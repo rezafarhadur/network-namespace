@@ -1,6 +1,6 @@
 # Network Namespace
 
-Linux kernal (v5.6) has 8 types of namespaces. Network namespace is one of the feature of linux kernal.
+Linux kernel (v5.6) has 8 types of namespaces. Network namespace is one of the feature of linux kernel.
 Most container technologies use this feature to create isolated  network stack in the operating system. We can create virtualized network stack with its interfaces, IP range, routing table etc. We can run application in different network stacks.
 
 *VETH* devices are virtual ethernet devices. They can act as tunnels between network namespaces to create a bridge to a physical network device in another namespace, but can also be used as standalone network devices. The virtual ethernet device will act as a tunnel between the network namespaces that we will create.
